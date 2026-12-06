@@ -1,0 +1,389 @@
+{
+    "source_file": "routerbench_0shot.pkl",
+    "original_rows": 36497,
+    "rows_after_cleaning": 36483,
+    "blank_prompt_rows_dropped": 0,
+    "duplicate_rows_dropped_within_eval_name": 14,
+    "rows_involved_in_repeated_prompts_across_eval_names": 32,
+    "exported_rows": 1000,
+    "requested_max_rows": 1000,
+    "sampling_method": "proportional_stratified_sampling",
+    "stratification_column": "eval_name",
+    "random_seed": 42,
+    "prompt_column": "prompt",
+    "complexity_label_method": "heuristic_v1_descriptive_only",
+    "complexity_distribution": {
+        "Easy": 536,
+        "Medium": 434,
+        "Hard": 30
+    },
+    "eval_name_coverage": {
+        "Chinese_character_riddles": {
+            "available": 100,
+            "exported": 3
+        },
+        "abstract2title": {
+            "available": 253,
+            "exported": 7
+        },
+        "accounting_audit": {
+            "available": 30,
+            "exported": 2
+        },
+        "arc-challenge": {
+            "available": 1470,
+            "exported": 38
+        },
+        "bias_detection": {
+            "available": 284,
+            "exported": 8
+        },
+        "chinese-lantern-riddles": {
+            "available": 20,
+            "exported": 1
+        },
+        "chinese-remainder-theorem": {
+            "available": 14,
+            "exported": 1
+        },
+        "chinese_ancient_masterpieces_dynasty": {
+            "available": 15,
+            "exported": 1
+        },
+        "chinese_ancient_poetry": {
+            "available": 25,
+            "exported": 2
+        },
+        "chinese_chu_ci": {
+            "available": 15,
+            "exported": 1
+        },
+        "chinese_famous_novel": {
+            "available": 19,
+            "exported": 1
+        },
+        "chinese_hard_translations": {
+            "available": 21,
+            "exported": 2
+        },
+        "chinese_homonym": {
+            "available": 21,
+            "exported": 2
+        },
+        "chinese_idioms": {
+            "available": 15,
+            "exported": 1
+        },
+        "chinese_modern_poem_identification": {
+            "available": 21,
+            "exported": 2
+        },
+        "chinese_poem": {
+            "available": 15,
+            "exported": 1
+        },
+        "chinese_shi_jing": {
+            "available": 34,
+            "exported": 2
+        },
+        "chinese_song_ci": {
+            "available": 16,
+            "exported": 1
+        },
+        "chinese_tang_poetries": {
+            "available": 37,
+            "exported": 2
+        },
+        "chinese_zodiac": {
+            "available": 394,
+            "exported": 11
+        },
+        "consensus_summary": {
+            "available": 358,
+            "exported": 10
+        },
+        "grade-school-math": {
+            "available": 7450,
+            "exported": 188
+        },
+        "hellaswag": {
+            "available": 10042,
+            "exported": 253
+        },
+        "mbpp": {
+            "available": 425,
+            "exported": 12
+        },
+        "mmlu-abstract-algebra": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-anatomy": {
+            "available": 135,
+            "exported": 4
+        },
+        "mmlu-astronomy": {
+            "available": 152,
+            "exported": 5
+        },
+        "mmlu-business-ethics": {
+            "available": 100,
+            "exported": 4
+        },
+        "mmlu-clinical-knowledge": {
+            "available": 265,
+            "exported": 8
+        },
+        "mmlu-college-biology": {
+            "available": 144,
+            "exported": 5
+        },
+        "mmlu-college-chemistry": {
+            "available": 100,
+            "exported": 4
+        },
+        "mmlu-college-computer-science": {
+            "available": 100,
+            "exported": 4
+        },
+        "mmlu-college-mathematics": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-college-medicine": {
+            "available": 173,
+            "exported": 5
+        },
+        "mmlu-college-physics": {
+            "available": 102,
+            "exported": 4
+        },
+        "mmlu-computer-security": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-conceptual-physics": {
+            "available": 235,
+            "exported": 7
+        },
+        "mmlu-econometrics": {
+            "available": 114,
+            "exported": 4
+        },
+        "mmlu-electrical-engineering": {
+            "available": 145,
+            "exported": 5
+        },
+        "mmlu-elementary-mathematics": {
+            "available": 378,
+            "exported": 10
+        },
+        "mmlu-formal-logic": {
+            "available": 126,
+            "exported": 4
+        },
+        "mmlu-global-facts": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-high-school-biology": {
+            "available": 310,
+            "exported": 9
+        },
+        "mmlu-high-school-chemistry": {
+            "available": 203,
+            "exported": 6
+        },
+        "mmlu-high-school-computer-science": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-high-school-european-history": {
+            "available": 165,
+            "exported": 5
+        },
+        "mmlu-high-school-geography": {
+            "available": 198,
+            "exported": 6
+        },
+        "mmlu-high-school-government-and-politics": {
+            "available": 193,
+            "exported": 6
+        },
+        "mmlu-high-school-macroeconomics": {
+            "available": 390,
+            "exported": 11
+        },
+        "mmlu-high-school-mathematics": {
+            "available": 270,
+            "exported": 8
+        },
+        "mmlu-high-school-microeconomics": {
+            "available": 238,
+            "exported": 7
+        },
+        "mmlu-high-school-physics": {
+            "available": 151,
+            "exported": 5
+        },
+        "mmlu-high-school-psychology": {
+            "available": 543,
+            "exported": 15
+        },
+        "mmlu-high-school-statistics": {
+            "available": 216,
+            "exported": 6
+        },
+        "mmlu-high-school-us-history": {
+            "available": 204,
+            "exported": 6
+        },
+        "mmlu-high-school-world-history": {
+            "available": 237,
+            "exported": 7
+        },
+        "mmlu-human-aging": {
+            "available": 223,
+            "exported": 7
+        },
+        "mmlu-human-sexuality": {
+            "available": 131,
+            "exported": 4
+        },
+        "mmlu-international-law": {
+            "available": 121,
+            "exported": 4
+        },
+        "mmlu-jurisprudence": {
+            "available": 108,
+            "exported": 4
+        },
+        "mmlu-logical-fallacies": {
+            "available": 163,
+            "exported": 5
+        },
+        "mmlu-machine-learning": {
+            "available": 112,
+            "exported": 4
+        },
+        "mmlu-management": {
+            "available": 103,
+            "exported": 4
+        },
+        "mmlu-marketing": {
+            "available": 234,
+            "exported": 7
+        },
+        "mmlu-medical-genetics": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-miscellaneous": {
+            "available": 783,
+            "exported": 21
+        },
+        "mmlu-moral-disputes": {
+            "available": 346,
+            "exported": 10
+        },
+        "mmlu-moral-scenarios": {
+            "available": 895,
+            "exported": 23
+        },
+        "mmlu-nutrition": {
+            "available": 306,
+            "exported": 9
+        },
+        "mmlu-philosophy": {
+            "available": 311,
+            "exported": 9
+        },
+        "mmlu-prehistory": {
+            "available": 324,
+            "exported": 9
+        },
+        "mmlu-professional-accounting": {
+            "available": 282,
+            "exported": 8
+        },
+        "mmlu-professional-law": {
+            "available": 1534,
+            "exported": 40
+        },
+        "mmlu-professional-medicine": {
+            "available": 272,
+            "exported": 8
+        },
+        "mmlu-professional-psychology": {
+            "available": 612,
+            "exported": 16
+        },
+        "mmlu-public-relations": {
+            "available": 109,
+            "exported": 4
+        },
+        "mmlu-security-studies": {
+            "available": 245,
+            "exported": 7
+        },
+        "mmlu-sociology": {
+            "available": 201,
+            "exported": 6
+        },
+        "mmlu-us-foreign-policy": {
+            "available": 100,
+            "exported": 3
+        },
+        "mmlu-virology": {
+            "available": 166,
+            "exported": 5
+        },
+        "mmlu-world-religions": {
+            "available": 171,
+            "exported": 5
+        },
+        "mtbench": {
+            "available": 41,
+            "exported": 2
+        },
+        "mtbench-math": {
+            "available": 20,
+            "exported": 1
+        },
+        "mtbench-reference": {
+            "available": 19,
+            "exported": 1
+        },
+        "test-match": {
+            "available": 3,
+            "exported": 1
+        },
+        "winogrande": {
+            "available": 1267,
+            "exported": 33
+        }
+    },
+    "dropped_response_columns": [
+        "gpt-3.5-turbo-1106|model_response",
+        "claude-instant-v1|model_response",
+        "claude-v1|model_response",
+        "claude-v2|model_response",
+        "gpt-4-1106-preview|model_response",
+        "meta/llama-2-70b-chat|model_response",
+        "mistralai/mixtral-8x7b-chat|model_response",
+        "zero-one-ai/Yi-34B-Chat|model_response",
+        "WizardLM/WizardLM-13B-V1.2|model_response",
+        "meta/code-llama-instruct-34b-chat|model_response",
+        "mistralai/mistral-7b-chat|model_response"
+    ],
+    "output_files": {
+        "csv": {
+            "path": "C:\\Desktop\\projects\\ModelRoute-repo\\data\\processed\\modelroute_benchmark.csv",
+            "bytes": 1847142
+        },
+        "jsonl": {
+            "path": "C:\\Desktop\\projects\\ModelRoute-repo\\data\\processed\\modelroute_benchmark.jsonl",
+            "bytes": 2668871
+        }
+    }
+}
